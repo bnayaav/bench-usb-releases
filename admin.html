@@ -57,6 +57,7 @@
   <div style="flex:3"><input id="key" placeholder="BENCH-XXXXX-XXXXX-XXXXX-XXXXX"></div>
   <button id="reset" class="sec">העבר למחשב אחר</button>
   <button id="revoke" class="sec">חסום</button>
+  <button id="unrevoke" class="sec">בטל חסימה</button>
  </div>
  <div class="mini">"העבר" מנתק את המפתח מהמחשב הנוכחי כדי שהלקוח יפעיל אותו במחשב אחר. "חסום" מבטל מפתח שדלף.</div>
  <div id="keyMsg" class="msg"></div>
@@ -91,6 +92,7 @@ $("issue").onclick=async()=>{
 };
 $("reset").onclick=async()=>{const b=$("keyMsg");try{await call("/admin/reset","POST",{key:$("key").value});msg(b,"המפתח שוחרר. הלקוח יכול להפעיל אותו במחשב חדש.",true);load();}catch(e){msg(b,e.message)}};
 $("revoke").onclick=async()=>{const b=$("keyMsg");if(!confirm("לחסום את המפתח הזה לצמיתות?"))return;try{await call("/admin/revoke","POST",{key:$("key").value});msg(b,"המפתח נחסם.",true);load();}catch(e){msg(b,e.message)}};
+$("unrevoke").onclick=async()=>{const b=$("keyMsg");try{await call("/admin/unrevoke","POST",{key:$("key").value});msg(b,"החסימה בוטלה. אפשר להפעיל שוב עם אותו מפתח.",true);load();}catch(e){msg(b,e.message)}};
 $("refresh").onclick=load;
 async function load(){const b=$("listMsg");msg(b,"טוען...",true);
  try{const d=await call("/admin/list","GET");const tb=$("tbl").querySelector("tbody");tb.innerHTML="";

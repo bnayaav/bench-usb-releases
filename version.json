@@ -1,6 +1,6 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/main/BenchUSB.exe",
-  "notes": "Ready programs to switch on, color scheme that follows the logo, default branding.",
-  "sha256": "6eafed7d061fd6d3890e589b63fa7b926804d3677d56b1844c6412a687601509"
+  "notes": "A permanent update button, and update checks while the program is open.",
+  "sha256": "7b5067e7c1803d5da1af30529cae1680626ec9030986251defd415727a9c6c03"
 }

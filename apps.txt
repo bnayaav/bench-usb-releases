@@ -1,0 +1,7 @@
+# id|name|kind|file|address|SHA-256, or signed:publisher when the maker replaces the file in place|silent switches
+chrome|Google Chrome|msi|googlechromestandaloneenterprise64.msi|https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi|signed:Google|/qn /norestart
+reader|Adobe Acrobat Reader|exe|AcroRdrDCx642600322210_MUI.exe|https://ardownload3.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322210/AcroRdrDCx642600322210_MUI.exe|0E2C062DF26ADB292878E1718CF184A42E4BD04F5D7921F6FDBF4D0D29144E00|-sfx_nu /sAll /rs /msi EULA_ACCEPT=YES
+anydesk|AnyDesk|exe|AnyDesk.exe|https://download.anydesk.com/AnyDesk.exe|signed:AnyDesk|--install "C:\Program Files (x86)\AnyDesk" --start-with-win --create-shortcuts --create-desktop-icon --silent
+vlc|VLC media player|exe|vlc-3.0.24-win64.exe|https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe|D711E1E1FE52052748C39080C7DCE63F6B7E4C315EFEDF1774A3F1957B782FF3|/S
+winrar|WinRAR|exe|winrar-x64-730.exe|https://www.rarlab.com/rar/winrar-x64-730.exe|FD96B506F92E06F5875734F7804AC8352058B892E547F6809F5C9946B83730B5|-s1
+zoom|Zoom|msi|ZoomInstallerFull-7.3.55624.msi|https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=x64|04B389E4F8BFF57D3894878D12D380F41CDB31021E1C57E29403F2D0C5D2093B|/qn /norestart

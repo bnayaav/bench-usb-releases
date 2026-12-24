@@ -1,6 +1,6 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/main/BenchUSB.exe",
-  "notes": "Built-in disk and network drivers, Ventoy setup from the program, licence activation, fixed updates.",
-  "sha256": "a197eb79d6e3eb14b2659a26cd46188d4214638d3e5f8820e1d6271b7d625d69"
+  "notes": "Ready programs to switch on, color scheme that follows the logo, default branding.",
+  "sha256": "6eafed7d061fd6d3890e589b63fa7b926804d3677d56b1844c6412a687601509"
 }

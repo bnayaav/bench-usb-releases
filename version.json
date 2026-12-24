@@ -1,7 +1,7 @@
 {
-  "version": "0.16",
-  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/02d6f0913cf6d10a3b0252c9b908dffba9f40bc4/BenchUSB.exe",
-  "notes": "\u05e9\u05dd \u05d4\u05d3\u05d9\u05e1\u05e7 \u05dc\u05d0 \u05d9\u05e6\u05d9\u05d2 \u05d9\u05d5\u05ea\u05e8 'Ventoy'. \u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05db\u05e0\u05d4 \u05d4\u05d3\u05d9\u05e1\u05e7 \u05de\u05e7\u05d1\u05dc \u05d0\u05ea \u05e9\u05dd \u05d4\u05e2\u05e1\u05e7 \u05e9\u05dc\u05da, \u05d5\u05d1\u05e8\u05e9\u05d9\u05de\u05d4 \u05de\u05d5\u05e4\u05d9\u05e2 \u05e9\u05dd \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9 \u05e2\u05d3 \u05e9\u05ea\u05e9\u05de\u05e8\u05d5.",
-  "sha256": "bc55f5c7485e24944bb2c91adc6bb0afb1197f2957b286c4a130b9716bc6b7cf",
-  "sig": "Vw1Od0wzbZ+pM4vbSAxi9Z/wOGCL8hTNnQ8chy01BooM1qBAWo/Its1iyQJ/Q7q7KP5WE+sI1wToF0tiVpGj5k7RmBMlxq4pFv5mNy4AhXXBbGJFyFwazXYIFMoMpGt3zDcYHUOd4QCNk56fjwDmzZ0PLfdO0CGR7BXru9cKBPElnckKkePMSRYU4VSJAMa/HNzd/bj0XJSYu/R1sgOutOn7WN9x6e92LdwhnzbfFGOzMpybvwCeIXqpW+vz1q0JTdwektFPvH3SUbSgbLSMsSvbOIsdXzv4tFx/VK3+BGGUpPF1J5dwg46x8E/MUksFLKp1htSPV4l6GCn+qCoxsg=="
+  "version": "0.17",
+  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/a89d30467e9399fe2ea379cbe6936cb7f9aeb3f5/BenchUSB.exe",
+  "notes": "\u05d4\u05e6\u05e4\u05e0\u05ea \u05d4\u05e1\u05e7\u05e8\u05d9\u05e4\u05d8\u05d9\u05dd: \u05e2\u05d5\u05d6\u05e8\u05d9 \u05d4\u05d3\u05e8\u05d9\u05d9\u05d1\u05e8\u05d9\u05dd (\u05d9\u05d9\u05e6\u05d5\u05d0/\u05d4\u05ea\u05e7\u05e0\u05d4) \u05e0\u05e9\u05de\u05e8\u05d9\u05dd \u05de\u05d5\u05e6\u05e4\u05e0\u05d9\u05dd \u05d5\u05e0\u05e2\u05d5\u05dc\u05d9\u05dd \u05dc\u05db\u05d5\u05e0\u05df, \u05e2\u05dd \u05de\u05e9\u05d2\u05e8 \u05e7\u05e6\u05e8 \u05dc\u05dc\u05d7\u05d9\u05e6\u05d4. \u05e9\u05d5\u05dd \u05e1\u05e7\u05e8\u05d9\u05e4\u05d8 \u05dc\u05d5\u05d2\u05d9\u05e7\u05d4 \u05dc\u05d0 \u05e0\u05e9\u05d0\u05e8 \u05e7\u05e8\u05d9\u05d0 \u05e2\u05dc \u05d4\u05db\u05d5\u05e0\u05df.",
+  "sha256": "b26ee9fa24bb7521649cceb3f4e9f71422579f59bbde674ead33913be320f6ac",
+  "sig": "V5NSnrW8qbrWWWdDddrQbaXTxFPU8iQfHB6pvwpGQOvmzvcQ29cS1/2bJ/0XpdphUp4kmswqoNj1vDMaL1fo86AU1CQZsbHL5GptiFhc3aXSahC6+f10A7cV6EEkGhWouNH2z+12zNGiTla6CifmLzIvwNqxzMURBDtcSe25LzVAybzuZbYatpZJNUsD6blR/9a3EvmzVd2PR7TeiUmhLPAUgIJRaERESK9OyxuUJ6Zq/DMWYgQmMbzKCx+WEymextgh0KEyr8dogAJ4ladh92/KYf2toINsXI/v7ww5WYo8qorfEjkNlXdByZkKDlMEzBdY1YQOEqMa56CSor92pg=="
 }

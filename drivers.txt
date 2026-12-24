@@ -1,0 +1,41 @@
+VMD|Intel RST VMD 11-13 gen|c/msdownload/update/driver/drvs/2025/02/9ef121be-ce9e-452c-a6dc-6d20b15fb7a1_98f9769d22bff8ad475a7d1f790a7e1bc7fc784e.cab
+VMD|Intel RST VMD 12-14 gen (Windows 10)|c/msdownload/update/driver/drvs/2025/11/89e10ab8-20a2-4d94-8c32-2b6466f86bfd_6239042da5c64410e215eba441c9679262a5b02a.cab
+VMD|Intel RST VMD 12-15 gen|c/msdownload/update/driver/drvs/2026/03/f03a0e41-7a93-4098-8fd1-3c8d8d4141fa_d382d52ffab4bc13db4d949d36e6f1eef4d11fd0.cab
+VMD|Intel RST VMD Core Ultra|c/msdownload/update/driver/drvs/2026/10/4da3c691-81bf-445c-b2fd-99cd8c391ec1_d4efbc4bc6fad316e76b09a1b7738e5e287adea4.cab
+VMD|Intel RST RAID|d/msdownload/update/driver/drvs/2023/02/9b9fd14c-1d1c-449c-a2ba-6575ec77997a_243224cbc7829a1469b2101e6789c6dd9c592fe2.cab
+Extra|Realtek LAN 1G|d/msdownload/update/driver/drvs/2026/01/16270d4d-ca9d-4fb6-a0f4-e4354f3f98bb_63e362b5d90631a42779ff2986cd9e92eb2dc96f.cab
+Extra|Realtek LAN 2.5G|c/msdownload/update/driver/drvs/2026/12/9cef6314-6036-4d80-8392-3ddd30e69cd6_dd1f89c6e5a8f53d995230b582dc55ba87db855f.cab
+Extra|Intel LAN I225 I226|d/msdownload/update/driver/drvs/2026/06/6673f0b1-5eef-4ed8-bf3d-b831fe75c7e6_498295c3726ca53ad14a5e24aae7a89a2973f979.cab
+Extra|Intel LAN I219|c/msdownload/update/driver/drvs/2026/02/3de915d8-3c4d-4341-a002-840a5d8be101_97f01c46b968a3faa7e4a342a4b1dfb88ed86bbe.cab
+Extra|Intel LAN I219 12-15 gen|d/msdownload/update/driver/drvs/2026/10/ed9e2c55-ef69-4fd2-b58b-3d6a285e5e33_5a1c4f057b2fb26735579312e1cb773ded31cc9f.cab
+Extra|Realtek Wi-Fi 8821CE|d/msdownload/update/driver/drvs/2026/03/eca7302e-cc51-428e-a42e-dda3c18aca8e_2f9bf7a8e56e10993524eb5d4771ac53e097eaf8.cab
+Extra|Realtek Wi-Fi 8822CE|c/msdownload/update/driver/drvs/2025/04/de87f4dc-1032-4a29-bc95-49c9f29bac5d_a996c0fde757dd0d9218b055bccb8e8a733d4007.cab
+Extra|Realtek Wi-Fi 8852BE|d/msdownload/update/driver/drvs/2026/07/f69a5370-88eb-4023-886c-3e64260f5876_f512db5869cfdecdc184baa482a687e1c10c5ae8.cab
+Extra|MediaTek Wi-Fi MT7921|c/msdownload/update/driver/drvs/2026/06/6e2afce3-29c5-4976-acba-224d85ff0eca_b73b6ad860b4462005c5978376f2bd3ff6761d41.cab
+Extra|MediaTek Wi-Fi MT7902 MT7922|c/msdownload/update/driver/drvs/2026/10/65703f07-5d21-411d-bf07-3eb830a46957_31a20943d060d3b000ffaa2897ab7878f4b82ca9.cab
+Extra|Intel Wi-Fi 9000 AX201 AX210 AX211 BE201|d/msdownload/update/driver/drvs/2026/04/a855de7b-b2e8-4192-8bca-2d3c74dc8665_2a7b7fffc6bd37f5093c6a0261f9aea45ac475f4.cab
+Extra|Intel Wi-Fi AX200|d/msdownload/update/driver/drvs/2026/01/482bde6e-59be-44a7-9977-f767402f555e_29b8fc460f645ece8071cbd332c5141ed993c4b4.cab
+Extra|Intel Wi-Fi BE200|c/msdownload/update/driver/drvs/2026/05/40112b42-ee5c-4596-b784-8123efacb396_06fc1b5d294c8e48317e6e45aa95001a33dda687.cab
+Extra|Intel Wi-Fi 8265|d/msdownload/update/driver/drvs/2023/05/9ca2b92e-1a13-40b0-b15d-3b593adb613e_171e5219a0b106f2be34e17cd71431024ba84b54.cab
+Extra|Intel Wi-Fi 7265 3165|d/msdownload/update/driver/drvs/2023/12/7fda849b-cf6f-4bcb-acfa-e9177674bc8b_adc1814b4da04b6008040a28f184cd9699f48a39.cab
+Extra|MediaTek Wi-Fi MT7925|c/msdownload/update/driver/drvs/2026/12/0c9133d4-6e70-4871-8809-1eb01c69430e_6486ee22bd38b5a28e23e2a4b13566aee1bfd5a6.cab
+Extra|MediaTek Wi-Fi MT7663|d/msdownload/update/driver/drvs/2023/06/68904f9b-8c93-4815-8f97-dc3c22b64da6_72650bcd8ef61881d90ec81ee716c2f94e4fe8e6.cab
+Extra|MediaTek Wi-Fi MT7630|d/msdownload/update/driver/drvs/2015/06/20738831_1f0b9795080632bd803b86dfeb00944ac103b0d4.cab
+Extra|Qualcomm Wi-Fi QCA6174 QCA9377|c/msdownload/update/driver/drvs/2024/10/7cadec8f-ac77-4c86-80fc-3d3316b66631_2a64e55f5b717f051f5ed4cbe50435785635ac47.cab
+Extra|Qualcomm Wi-Fi QCA9565|d/msdownload/update/driver/drvs/2025/04/22d7e8e1-4fae-4382-8fef-c0a9cc32e93c_b1542e5fb271a7911f4beca7944181dd0a2a7c3c.cab
+Extra|Qualcomm Wi-Fi AR9485|c/msdownload/update/driver/drvs/2018/03/211a600e-e274-44dc-af00-870410abba2c_37ef7631bcc69dbe00d543e24d455bad3654c498.cab
+Extra|Qualcomm Wi-Fi WCN6855|d/msdownload/update/driver/drvs/2026/08/e62e8822-b035-4d01-bd84-b07d0898d10e_0bc0154f09232e5a09e3828cc29d7a97b0c163f7.cab
+Extra|Qualcomm Wi-Fi WCN7850|c/msdownload/update/driver/drvs/2026/10/e55e0e90-ca15-4896-85a1-6f9b2f4c56e0_aa2199a67ea3b23de3e3b3415481800760e885b7.cab
+Extra|Realtek Wi-Fi 8723BE 8821AE|c/msdownload/update/driver/drvs/2022/04/6f694af7-2799-4c57-b57f-9fe1203cda73_f02ee55184ef4b2d67a61d21106cc014ad795a82.cab
+Extra|Realtek Wi-Fi 8723DE 8822BE|c/msdownload/update/driver/drvs/2023/02/netrtwlane_4ac655777aa52f1838ce00540af4d5e8e83079e3.cab
+Extra|Realtek Wi-Fi 8851BE|d/msdownload/update/driver/drvs/2026/07/7a9a8f2c-1349-4b98-ad60-8f73783c9d63_8cc47b3b18941fcba932e7b8d8bbcfb8d861c6cc.cab
+Extra|Realtek Wi-Fi 8852AE|d/msdownload/update/driver/drvs/2026/03/534a7d16-5e86-4f6e-ad08-f0f3de0f4604_7b63656fbe6dfce5dbd20361ba8af03ece851571.cab
+Extra|Realtek Wi-Fi 8852CE|c/msdownload/update/driver/drvs/2026/09/b5fc7a6d-d608-46bd-b9dc-2b9fd237a82d_4e6116c3568b637bac207e62f8b78b2229e172d0.cab
+Extra|Realtek Wi-Fi 8922AE|d/msdownload/update/driver/drvs/2026/11/12e49841-308d-4d14-8ec5-9ec1b450930a_c88d489bd42b624772344868f65c9554ca036925.cab
+Extra|Realtek LAN 5G|c/msdownload/update/driver/drvs/2026/12/dd26a90e-4f6f-4208-ba88-f20e8ffde2f0_1583c4e5c697bd30c0e6d8922eb4c8b4fcb20258.cab
+Extra|Realtek LAN 100M|d/msdownload/update/driver/drvs/2024/09/7016fe93-3a94-4939-8174-d5d7a2abd0b6_042bbb005b336d1b0a374aeae38b1255460058fc.cab
+Extra|Realtek USB LAN 1G|d/msdownload/update/driver/drvs/2026/06/22322636-c646-4ff2-aa3b-a8c9ead23edd_bcb8ca26676c360c54ec54eabfad70333ec4ac3e.cab
+Extra|Realtek USB LAN 2.5G|c/msdownload/update/driver/drvs/2026/06/27ad4fd3-82fd-4332-80fd-1c1fc53107c9_79ea94d88e6742329758061b8dcc673cbb84d9a1.cab
+Extra|Killer LAN E2400|c/msdownload/update/driver/drvs/2020/08/34bf37c3-1362-4f10-b644-bceb5f3fc535_667fcefc92116ad720d47df6812b4b927616b453.cab
+Extra|Broadcom Wi-Fi BCM43142|d/msdownload/update/driver/drvs/2017/08/898cc945-92f6-4344-a3b1-014621379254_6ab6e7cfab81ea0558571508a1ece41c70b0d890.cab
+Extra|Broadcom Wi-Fi BCM4360|c/msdownload/update/driver/drvs/2020/07/361eb363-881c-4e99-b6c3-59d542ca81c5_b518765687ee78577b86b8c69cbf6ef90a0be977.cab

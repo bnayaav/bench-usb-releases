@@ -28,6 +28,7 @@
  .pill{font-size:12px;padding:2px 8px;border-radius:99px}
  .free{background:#eef2f1;color:var(--soft)} .used{background:#e2f1ec;color:var(--ac)} .rev{background:#fde4dc;color:var(--warn)}
  .keys{background:#eef2f1;border-radius:8px;padding:12px;margin-top:10px;font-family:Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+ button.small{padding:6px 10px;font-size:13px}
  .mini{font-size:12px;color:var(--soft);margin-top:6px}
 </style></head><body><div class="wrap">
 <h1><span class="logo">⎘</span> Bench USB — ניהול רישיונות</h1>
@@ -67,7 +68,14 @@
  <h2>כל המפתחות</h2>
  <button id="refresh" class="sec">רענן רשימה</button>
  <div id="listMsg" class="msg"></div>
- <table id="tbl" style="display:none"><thead><tr><th>מפתח</th><th>מצב</th><th>הערה</th><th>מקור</th></tr></thead><tbody></tbody></table>
+ <table id="tbl" style="display:none"><thead><tr><th>מפתח</th><th>מצב</th><th>הערה</th><th>דיסקים</th></tr></thead><tbody></tbody></table>
+</div>
+
+<div class="card" id="stk" style="display:none">
+ <h2>הדיסקים של <span id="stkKey" class="key"></span></h2>
+ <div class="row"><div><label>כמה דיסקים מותר</label><input id="max" type="number" min="0" max="500"></div><button id="setMax">שמור מכסה</button></div>
+ <table id="stkTbl"><thead><tr><th>שם החנות על המסך</th><th>נוצר</th><th>בתוקף עד</th><th></th></tr></thead><tbody></tbody></table>
+ <div id="stkMsg" class="msg"></div>
 </div>
 
 <script>
@@ -94,16 +102,24 @@ $("reset").onclick=async()=>{const b=$("keyMsg");try{await call("/admin/reset","
 $("revoke").onclick=async()=>{const b=$("keyMsg");if(!confirm("לחסום את המפתח הזה לצמיתות?"))return;try{await call("/admin/revoke","POST",{key:$("key").value});msg(b,"המפתח נחסם.",true);load();}catch(e){msg(b,e.message)}};
 $("unrevoke").onclick=async()=>{const b=$("keyMsg");try{await call("/admin/unrevoke","POST",{key:$("key").value});msg(b,"החסימה בוטלה. אפשר להפעיל שוב עם אותו מפתח.",true);load();}catch(e){msg(b,e.message)}};
 $("refresh").onclick=load;
+const esc=s=>(s||"").toString().replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),day=t=>new Date(t*1000).toLocaleDateString("he-IL");
+let open=null;
+function sticks(k){open=k.key;const c=$("stk");c.style.display="block";$("stkKey").textContent=k.key;$("max").value=k.max;msg($("stkMsg"),"",true);
+ const tb=$("stkTbl").querySelector("tbody");tb.innerHTML="";(k.sticks||[]).forEach(s=>{const tr=document.createElement("tr");
+  tr.innerHTML=`<td>${esc(s.shop)||"ללא שם"}<div class="mini">${esc(s.id.slice(0,9))}</div></td><td>${day(s.first)}</td><td>${day(s.expires)}</td><td><button class="sec small">הסר</button></td>`;
+  tr.querySelector("button").onclick=async()=>{if(!confirm("להסיר את הדיסק מהרישיון? המקום יתפנה לדיסק אחר. הדיסק שהוסר יפסיק לעבוד רק בתאריך התוקף שלו."))return;try{await call("/admin/stick-remove","POST",{key:k.key,id:s.id});await load();msg($("stkMsg"),"הדיסק הוסר.",true);}catch(e){msg($("stkMsg"),e.message)}};tb.appendChild(tr);});
+ $("stkTbl").style.display=(k.sticks||[]).length?"table":"none";}
+$("setMax").onclick=async()=>{try{await call("/admin/limit","POST",{key:open,max:+$("max").value});await load();msg($("stkMsg"),"המכסה נשמרה. אם היא לא מתעדכנת ברשימה, רעננו בעוד דקה.",true);}catch(e){msg($("stkMsg"),e.message)}};
 async function load(){const b=$("listMsg");msg(b,"טוען...",true);
  try{const d=await call("/admin/list","GET");const tb=$("tbl").querySelector("tbody");tb.innerHTML="";
   d.keys.sort((a,b)=>(b.issued||0)-(a.issued||0)).forEach(k=>{
    const st=k.revoked?["rev","חסום"]:k.hwid?["used","פעיל במחשב"]:["free","פנוי"];
    const tr=document.createElement("tr");
-   tr.innerHTML=`<td class="key">${k.key}</td><td><span class="pill ${st[0]}">${st[1]}</span></td><td>${k.note||""}</td><td>${k.source||""}</td>`;
+   tr.innerHTML=`<td class="key">${k.key}</td><td><span class="pill ${st[0]}">${st[1]}</span></td><td>${esc(k.note)}</td><td><button class="sec small">${(k.sticks||[]).length} מתוך ${k.max}</button></td>`;
    tr.querySelector(".key").onclick=()=>{$("key").value=k.key;$("key").scrollIntoView({behavior:"smooth"});};
-   tr.querySelector(".key").style.cursor="pointer";tb.appendChild(tr);
+   tr.querySelector(".key").style.cursor="pointer";tb.appendChild(tr);tr.querySelector("button").onclick=()=>sticks(k);
   });
-  $("tbl").style.display=d.keys.length?"table":"none";msg(b,d.count+" מפתחות",true);
+  $("tbl").style.display=d.keys.length?"table":"none";msg(b,d.count+" מפתחות",true);const o=d.keys.find(k=>k.key===open);if(o){const y=scrollY;sticks(o);scrollTo(0,y);}
  }catch(e){msg(b,e.message)}}
 if($("tok").value)load();
 </script>

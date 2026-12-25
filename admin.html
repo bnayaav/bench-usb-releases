@@ -30,18 +30,26 @@
  .keys{background:#eef2f1;border-radius:8px;padding:12px;margin-top:10px;font-family:Consolas,monospace;white-space:pre-wrap;word-break:break-all}
  button.small{padding:6px 10px;font-size:13px}
  .mini{font-size:12px;color:var(--soft);margin-top:6px}
+ #code{letter-spacing:6px;font-size:22px;text-align:center;font-family:Consolas,monospace}
+ .top{display:flex;justify-content:space-between;align-items:center}
 </style></head><body><div class="wrap">
 <h1><span class="logo">⎘</span> Bench USB — ניהול רישיונות</h1>
 <p class="sub">כאן יוצרים מפתחות למכירה, מעבירים רישיון למחשב אחר וחוסמים מפתח שדלף.</p>
 
-<div class="card">
- <label>טוקן ניהול</label>
- <input id="tok" type="password" placeholder="מדביקים פעם אחת, נשמר בדפדפן הזה">
- <div class="mini">נשמר רק בדפדפן הזה. אל תשתפו אותו עם אף אחד.</div>
+<div class="card" id="loginCard" style="display:none">
+ <h2>התחברות</h2>
+ <label>קוד מהאפליקציה Google Authenticator</label>
+ <div class="row">
+  <div style="flex:2"><input id="code" inputmode="numeric" maxlength="6" placeholder="6 ספרות" autocomplete="one-time-code"></div>
+  <button id="login">התחבר</button>
+ </div>
+ <div class="mini">פותחים את Google Authenticator בטלפון, ומקלידים את הקוד בן 6 הספרות של Bench USB. ההתחברות נשמרת בדפדפן הזה ל־30 יום — אין טוקן לזכור.</div>
+ <div id="loginMsg" class="msg"></div>
 </div>
 
+<div id="app" style="display:none">
 <div class="card">
- <h2>יצירת מפתחות חדשים</h2>
+ <div class="top"><h2>יצירת מפתחות חדשים</h2><button id="logout" class="sec small">התנתק</button></div>
  <div class="row">
   <div><label>כמה</label><input id="cnt" type="number" value="1" min="1" max="100"></div>
   <div style="flex:2"><label>הערה (למשל שם הקונה)</label><input id="note" placeholder="לא חובה"></div>
@@ -77,20 +85,33 @@
  <table id="stkTbl"><thead><tr><th>שם החנות על המסך</th><th>נוצר</th><th>בתוקף עד</th><th></th></tr></thead><tbody></tbody></table>
  <div id="stkMsg" class="msg"></div>
 </div>
+</div>
 
 <script>
 const BASE="https://bench-usb-license.hanania2004.workers.dev";
 const $=id=>document.getElementById(id);
-$("tok").value=localStorage.benchAdmin||"";
-$("tok").oninput=()=>localStorage.benchAdmin=$("tok").value.trim();
-function hdr(){return{"Content-Type":"application/json","Authorization":"Bearer "+($("tok").value.trim())};}
+let sess=localStorage.benchSess||"";
+function hdr(){return{"Content-Type":"application/json","Authorization":"Bearer "+sess};}
+function showApp(on){$("app").style.display=on?"block":"none";$("loginCard").style.display=on?"none":"block";if(!on)setTimeout(()=>$("code").focus(),50);}
 async function call(path,method,body){
  const r=await fetch(BASE+path,{method,headers:hdr(),body:body?JSON.stringify(body):undefined});
+ if(r.status===401){sess="";localStorage.removeItem("benchSess");showApp(false);msg($("loginMsg"),"ההתחברות פגה. התחבר שוב עם קוד חדש.",false);throw new Error("צריך להתחבר מחדש");}
  const d=await r.json().catch(()=>({error:"שגיאת רשת"}));
  if(!r.ok)throw new Error(d.error||("שגיאה "+r.status));
  return d;
 }
 function msg(el,text,ok){el.className="msg "+(ok?"ok":"err");el.textContent=text;}
+$("login").onclick=async()=>{
+ const b=$("loginMsg");msg(b,"בודק...",true);
+ try{
+  const r=await fetch(BASE+"/admin/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code:($("code").value||"").replace(/\D/g,"")})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(d.error||"קוד שגוי");
+  sess=d.token;localStorage.benchSess=sess;$("code").value="";showApp(true);load();
+ }catch(e){msg(b,e.message)}
+};
+$("code").addEventListener("keydown",e=>{if(e.key==="Enter")$("login").click();});
+$("logout").onclick=()=>{sess="";localStorage.removeItem("benchSess");showApp(false);};
 $("issue").onclick=async()=>{
  const b=$("issueMsg");msg(b,"יוצר...",true);
  try{const d=await call("/admin/issue","POST",{count:+$("cnt").value||1,note:$("note").value});
@@ -121,6 +142,6 @@ async function load(){const b=$("listMsg");msg(b,"טוען...",true);
   });
   $("tbl").style.display=d.keys.length?"table":"none";msg(b,d.count+" מפתחות",true);const o=d.keys.find(k=>k.key===open);if(o){const y=scrollY;sticks(o);scrollTo(0,y);}
  }catch(e){msg(b,e.message)}}
-if($("tok").value)load();
+if(sess){showApp(true);load();}else{showApp(false);}
 </script>
 </div></body></html>

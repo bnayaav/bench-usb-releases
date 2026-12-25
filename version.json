@@ -1,7 +1,7 @@
 {
-  "version": "0.23",
-  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/be978f82ad64774d18e08e01f9409a21b5a50d7a/BenchUSB.exe",
-  "notes": "\u05de\u05e1\u05da \u05d1\u05d7\u05d9\u05e8\u05ea \u05d4\u05d3\u05d9\u05e1\u05e7: \u05ea\u05d5\u05e7\u05df \u05de\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e7\u05dc\u05d3\u05ea - \u05e2\u05db\u05e9\u05d9\u05d5 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d1\u05d7\u05d5\u05e8 \u05d2\u05dd \u05d1\u05de\u05e7\u05e9\u05d9\u05dd (\u05de\u05e1\u05e4\u05e8, \u05d7\u05e6\u05d9\u05dd/Tab, Enter \u05dc\u05d0\u05d9\u05e9\u05d5\u05e8), \u05dc\u05d0 \u05e8\u05e7 \u05d1\u05e2\u05db\u05d1\u05e8. \u05d7\u05e9\u05d5\u05d1 \u05db\u05e9\u05d0\u05d9\u05df \u05e2\u05d3\u05d9\u05d9\u05df \u05d3\u05e8\u05d9\u05d9\u05d1\u05e8 \u05dc\u05e2\u05db\u05d1\u05e8.",
-  "sha256": "4484b2105ea7ebdbb5d851680d6ce755d23f5339f10fde17e5830514d36f6c63",
-  "sig": "PTrju8i25QErajmMxkOeciWzvyghMn8mC7RohNNFDd3fLlZqhW4feC/oWmBG4sK5ERWhrehszf2YeoE35xVc8fikBSj3qbAYvX7RlhtibYWpQeW3LK3OsFI3qlcTUffOezpYLSMnMs9s3Y5tUV+5TQkcDPFxUoKee+WTgAPwHb/nD5Z9SkXe4AtyxOueaWeG2ibXq6JNJFzkmIH78Ar2z1GqWrermCuT/AzOvDE1jGEj84p2deSw32pZ3A+zqI9KbFJrzELDTzwMCGGgr8eBg7ZNW7BJ9s3KAot5y9DMKD7EbiH5mMjhaeQC1HyEq6p5pR43PgNhkCm3ih7cejbtuw=="
+  "version": "0.24",
+  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/5f1d70292ba8440431ff9281edda7089245b2dec/BenchUSB.exe",
+  "notes": "\u05de\u05e1\u05da \u05d4-Boot: \u05d4\u05d8\u05e7\u05e1\u05d8 \u05dc\u05e4\u05d9 \u05e9\u05e4\u05ea \u05d4\u05d4\u05ea\u05e7\u05e0\u05d4 (\u05d0\u05e0\u05d2\u05dc\u05d9\u05ea/\u05e2\u05d1\u05e8\u05d9\u05ea), \u05d5\u05e9\u05d5\u05e8\u05ea \u05d4\u05d4\u05ea\u05e7\u05e0\u05d4 \u05d4\u05d9\u05d0 \u05e2\u05db\u05e9\u05d9\u05d5 \u05db\u05e4\u05ea\u05d5\u05e8 \u05d2\u05d3\u05d5\u05dc \u05d5\u05d1\u05e8\u05d5\u05e8 \u05e2\u05dd \u05e4\u05d5\u05e0\u05d8 \u05d2\u05d3\u05d5\u05dc, \u05d1\u05de\u05e7\u05d5\u05dd \u05d8\u05e7\u05e1\u05d8 \u05e7\u05d8\u05df.",
+  "sha256": "7103ff2e58937e7f13e4bf1ac46f0fa428cc74856d50e7458cf25ae9911bfce4",
+  "sig": "agJojMurxNczo0RlKIXvhuiMe4COs4m7dAhh4LyqBfz9iTKWuG1VlRwDVEWNtKvkNYekKA/8RcwbczWKZgH2JkX8bEv1bDxV0P3mTlc1LYk/CGFGQ7E01GK5bh7YaL/QfldiSgVO626v+OF4coMI4JQMjAjN6jumQf7qxHduVLhvug/F+D+puDQuRYAJZv9e8qmORJQqw1lxqxgZmUw+6DLQP+8Pi4hfXv6fJFrhjpGyFqrv8LF0bNV+qXL7Wfov0RYk6b482O65Z7UL9hMV7tjNfc4DEtS0Bu1gJuLr0tOPp+FpVz3HQk+ZePptnL6f7qq9OaUpiT4Aa8YnEeS23Q=="
 }

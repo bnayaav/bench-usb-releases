@@ -1,7 +1,7 @@
 {
-  "version": "0.22",
-  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/77071822bd95d1fb2c13374e8a511511f4d4f84d/BenchUSB.exe",
-  "notes": "\u05d0\u05d7\u05e8\u05d9 \u05d4\u05d0\u05ea\u05d7\u05d5\u05dc \u05d4\u05e8\u05d0\u05e9\u05d5\u05df \u05d4\u05de\u05d7\u05e9\u05d1 \u05de\u05ea\u05e7\u05d9\u05df \u05d3\u05e8\u05d9\u05d9\u05d1\u05e8\u05d9\u05dd \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9\u05ea: \u05e1\u05e8\u05d9\u05e7\u05ea \u05d4\u05ea\u05e7\u05e0\u05d9\u05dd \u05d5\u05de\u05e9\u05d9\u05db\u05ea \u05d3\u05e8\u05d9\u05d9\u05d1\u05e8\u05d9\u05dd \u05de-Windows Update (\u05e7\u05d5\u05dc, \u05de\u05e1\u05da \u05de\u05d2\u05e2, \u05e6'\u05d9\u05e4\u05e1\u05d8), \u05e2\u05dd \u05d7\u05d9\u05d5\u05d5\u05d9 \u05e2\u05dc \u05d4\u05de\u05e1\u05da, \u05dc\u05e4\u05e0\u05d9 \u05d4\u05ea\u05e7\u05e0\u05ea \u05d4\u05ea\u05d5\u05db\u05e0\u05d5\u05ea.",
-  "sha256": "e38bdbbff38b9443fa0c2a509b60269d5b3e2fc42a3d6efe20e0a89f58af7954",
-  "sig": "D7f6SynaGR2lzloaer2V8fo1+rmVIUR/4vDVIGd8Wt2dMjRIXIeGKme+U/vQzz4nFr7/hungB752S89ooE1fJrW3dJlM5ABNSqagT6FvcZgWzY6dDQsDZ7RsvacBARxPheEvGug6fahbhUCoGiiWajxkxSkkiHNWz3c2AJb+LPCwU6HJNQopoUvuVDuCO9hzQOa+P7e6kuI6vfJl/B1zNx/jdbQuPLeke1gbEwXZymZyN02x7g5EUOOFivOSbetokFk4MuqalzyvbiSdXQuvB+qbfRAHK6G6kYEa4cA5aMas7a7cHuHS1QTG7PaZiFyjcbVqkvTWAqdmcjsBc9iMjQ=="
+  "version": "0.23",
+  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/be978f82ad64774d18e08e01f9409a21b5a50d7a/BenchUSB.exe",
+  "notes": "\u05de\u05e1\u05da \u05d1\u05d7\u05d9\u05e8\u05ea \u05d4\u05d3\u05d9\u05e1\u05e7: \u05ea\u05d5\u05e7\u05df \u05de\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e7\u05dc\u05d3\u05ea - \u05e2\u05db\u05e9\u05d9\u05d5 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d1\u05d7\u05d5\u05e8 \u05d2\u05dd \u05d1\u05de\u05e7\u05e9\u05d9\u05dd (\u05de\u05e1\u05e4\u05e8, \u05d7\u05e6\u05d9\u05dd/Tab, Enter \u05dc\u05d0\u05d9\u05e9\u05d5\u05e8), \u05dc\u05d0 \u05e8\u05e7 \u05d1\u05e2\u05db\u05d1\u05e8. \u05d7\u05e9\u05d5\u05d1 \u05db\u05e9\u05d0\u05d9\u05df \u05e2\u05d3\u05d9\u05d9\u05df \u05d3\u05e8\u05d9\u05d9\u05d1\u05e8 \u05dc\u05e2\u05db\u05d1\u05e8.",
+  "sha256": "4484b2105ea7ebdbb5d851680d6ce755d23f5339f10fde17e5830514d36f6c63",
+  "sig": "PTrju8i25QErajmMxkOeciWzvyghMn8mC7RohNNFDd3fLlZqhW4feC/oWmBG4sK5ERWhrehszf2YeoE35xVc8fikBSj3qbAYvX7RlhtibYWpQeW3LK3OsFI3qlcTUffOezpYLSMnMs9s3Y5tUV+5TQkcDPFxUoKee+WTgAPwHb/nD5Z9SkXe4AtyxOueaWeG2ibXq6JNJFzkmIH78Ar2z1GqWrermCuT/AzOvDE1jGEj84p2deSw32pZ3A+zqI9KbFJrzELDTzwMCGGgr8eBg7ZNW7BJ9s3KAot5y9DMKD7EbiH5mMjhaeQC1HyEq6p5pR43PgNhkCm3ih7cejbtuw=="
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.18",
-  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/1f75fb037d44052376f7841d5294e45b40f2e615/BenchUSB.exe",
-  "notes": "\u05d4\u05de\u05e9\u05d2\u05e8\u05d9\u05dd \u05e9\u05dc \u05d4\u05e2\u05d5\u05d6\u05e8\u05d9\u05dd \u05de\u05d1\u05e7\u05e9\u05d9\u05dd \u05d4\u05e8\u05e9\u05d0\u05ea \u05de\u05e0\u05d4\u05dc \u05dc\u05d1\u05d3 \u05d1\u05d3\u05d0\u05d1\u05dc \u05e7\u05dc\u05d9\u05e7 (UAC), \u05d1\u05dc\u05d9 \u05e7\u05dc\u05d9\u05e7 \u05d9\u05de\u05e0\u05d9.",
-  "sha256": "2c502b1366e8dd0d9a08a11bed9299d1053ca4e1511731b91dff4aa0e0b0dd3a",
-  "sig": "FP+b1n20ZaEIegDj8awU6FQ1fBlw03L1i+YFDfAFvMHF8IOB3H6kM56jiTNDuWg16OOLpU+wTzWxDKraLCYHB7ajXnbSVr1TzQyLpDH5uyBF7Aecjp03hPnKTjhArVpeEZkIiMeyIwDQlMRAPvvivJK2nXm4XsMh1vOwwE+mOvhkP+521Rl8duIc/p24oISIbLazra4pS0KywzftAkRUJP8Fn3THtCGGkAcGjlLAVZ1ZqDZWPczr1ZCBdHMrXqMJjmE8ONHK0C3e9VgLm+5jKLEfW1bZ57uiBlF6IHo4qWuSs9HqDxRZIxDbHKNXhBzBMIe+IJbkt02qUB4iL5KAXg=="
+  "version": "0.19",
+  "url": "https://raw.githubusercontent.com/bnayaav/bench-usb-releases/48e5449dadbf11a1a4d17d54a6d68fcfde177f23/BenchUSB.exe",
+  "notes": "\u05de\u05d9\u05ea\u05d5\u05d2 \u05d2\u05dd \u05dc\u05de\u05e1\u05da \u05d4-Boot: \u05e8\u05e7\u05e2 \u05e2\u05dd \u05d4\u05dc\u05d5\u05d2\u05d5 \u05d5\u05e9\u05dd \u05d4\u05d7\u05e0\u05d5\u05ea \u05d1\u05de\u05e7\u05d5\u05dd \u05d4\u05dc\u05d5\u05d2\u05d5 \u05e9\u05dc Ventoy, \u05d5\u05e9\u05dd Ventoy \u05de\u05d5\u05e1\u05ea\u05e8. \u05e0\u05db\u05ea\u05d1 \u05d1\u05e9\u05de\u05d9\u05e8\u05d4 \u05dc\u05d3\u05d9\u05e1\u05e7.",
+  "sha256": "864634ae64d5cff576dfac8d3cc1584985db7d73ceef50e0124352b99c56cbe3",
+  "sig": "ee7yLG+CxXInvQ0zBLnTwlotjWC/YD2KiaOWH1uoopevwbGdiUblYWw+X8bcUtUagSbXWWQnpcEga9e8GxETF79Py3q2FdQgI5FLuDI2qAsMJibqxgKHLJ5hKixLW/5MgF7ShrdEMURCOL3wiS2+eSGsHhUNaZg3vF8f0b+Ei1I5+G4WIWt95K5g4w+xauLkP4D1Erm2NwdfjHn81K9I38RFXnkD/9NkB7g2Jar6qZ46L4FmZqdCClWSoHuFc47cnbY+akAVB+y7YggEMVxoqr69mmYKg9u4FWFd45shQzp4PEk0BGaC/31F01hT3x0uXs/+V+1EKpXyfgITMdYpWg=="
 }
